@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <meta name="description" content="AulaQuest Matemáticas: guía de estudio y quiz adaptativo basado en el material CECYBOOK adjunto.">
+  <title>AulaQuest · Matemáticas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#inicio" data-action="go-home" aria-label="AulaQuest, ir al inicio">
+        <span class="brand-mark">AQ</span>
+        <span class="brand-copy"><strong>AulaQuest</strong><small>MATEMÁTICAS</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <button class="nav-link active" data-action="go-home">Inicio</button>
+        <button class="nav-link" data-action="go-topics">Temas</button>
+        <button class="nav-link" data-action="go-stats">Mi progreso</button>
+      </nav>
+      <div class="top-actions">
+        <button class="icon-button" data-action="toggle-theme" aria-label="Cambiar tema de color" title="Cambiar tema">◐</button>
+        <button class="avatar-button" data-action="go-stats" aria-label="Ver progreso">✦</button>
+      </div>
+    </header>
+    <main id="app" class="app-main" tabindex="-1">
+      <div class="loading-state"><span class="loader"></span><p>Preparando tu espacio de estudio…</p></div>
+    </main>
+    <footer class="footer">
+      <span>AulaQuest · Material de estudio basado en el PDF proporcionado</span>
+      <span>Funciona sin conexión · Progreso guardado en este navegador</span>
+    </footer>
+  </div>
+  <noscript><div class="noscript">Esta aplicación necesita JavaScript activado para funcionar.</div></noscript>
+</body>
+</html>
